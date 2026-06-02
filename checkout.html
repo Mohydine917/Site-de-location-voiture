@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - Rental Car</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Squada+One&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+        <div class="nav container">
+            <a href="index.html" class="logo">Rental Car <span>.</span></a>
+            <div class="navbar">
+              <a href="index.html" class="nav-link">Home</a>  
+              <a href="index.html#trending" class="nav-link">Trending</a>  
+              <a href="index.html#rentals" class="nav-link">Cars</a>  
+              <a href="#" class="nav-link">Localisation</a>  
+              <a href="#" class="nav-link">Reviews</a>  
+            </div>
+            <div class="nav-icons">
+              <a href="#"><i class='bx bx-search-alt'></i></a>
+              <a href="signin-up.html"><i class='bx bx-user user-icon'></i></a>
+              <div class="menu-icon">
+                <div class="line1"></div>  
+                <div class="line2"></div>  
+                <div class="line3"></div>  
+              </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="checkout-container">
+      <h1 class="checkout-title">Complete Your Booking</h1>
+      
+      <div class="checkout-content">
+        <!-- Order Summary Card -->
+        <div class="order-summary">
+          <div class="card">
+            <div class="card-header">
+              <h2>Order Summary</h2>
+            </div>
+            <div class="card-content">
+              <div class="vehicle-image">
+                <!-- Vehicle image will be inserted here by JavaScript -->
+              </div>
+              
+              <div class="vehicle-details">
+                <h3 id="vehicle-name"><!-- Vehicle name will be inserted here --></h3>
+                <p id="vehicle-type"><!-- Vehicle type will be inserted here --></p>
+              </div>
+              
+              <div class="booking-details">
+                <div class="date-selection">
+                  <div class="date-field">
+                    <label for="pickup-date-input">Pickup Date:</label>
+                    <input type="date" id="pickup-date-input" class="date-input">
+                    <p id="pickup-date" class="selected-date"><!-- Will be filled by JS --></p>
+                  </div>
+                  
+                  <div class="date-field">
+                    <label for="return-date-input">Return Date:</label>
+                    <input type="date" id="return-date-input" class="date-input">
+                    <p id="return-date" class="selected-date"><!-- Will be filled by JS --></p>
+                  </div>
+                </div>
+                
+                <div class="detail-row">
+                  <span>Price per day:</span>
+                  <span id="price-per-day"><!-- Will be filled by JS --></span>
+                </div>
+                
+                <div class="detail-row duration">
+                  <span>Duration:</span>
+                  <span id="duration"><!-- Will be filled by JS --></span>
+                </div>
+                
+                <div class="detail-row total">
+                  <span>Total:</span>
+                  <span id="total-price"><!-- Will be filled by JS --></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Checkout Form -->
+        <div class="checkout-form">
+          <div class="card">
+            <div class="card-header">
+              <h2>Booking Information</h2>
+              <p>Please fill in your details to complete the booking</p>
+            </div>
+            <div class="card-content">
+              <form id="checkout-form">
+                <div class="form-section">
+                  <h3>Personal Information</h3>
+                  
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="firstName">First Name</label>
+                      <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                      <label for="lastName">Last Name</label>
+                      <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                  </div>
+                  
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="email">Email</label>
+                      <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                      <label for="phone">Phone</label>
+                      <input type="tel" id="phone" name="phone" required>
+                    </div>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" name="address" required>
+                  </div>
+                  
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="city">City</label>
+                      <input type="text" id="city" name="city" required>
+                    </div>
+                    
+                    <div class="form-group">
+                      <label for="zipCode">Zip Code</label>
+                      <input type="text" id="zipCode" name="zipCode" required>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="form-section">
+                  <h3>Payment Information</h3>
+                  
+                  <div class="form-group">
+                    <label for="cardName">Name on Card</label>
+                    <input type="text" id="cardName" name="cardName" required>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="cardNumber">Card Number</label>
+                    <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" required>
+                  </div>
+                  
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="expiryDate">Expiry Date</label>
+                      <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/YY" required>
+                    </div>
+                    
+                    <div class="form-group">
+                      <label for="cvv">CVV</label>
+                      <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                    </div>
+                  </div>
+                </div>
+                
+                <button type="submit" id="complete-booking" class="btn-submit">
+                  Complete Booking - <span id="button-total">Pay</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast">
+      <div class="toast-content">
+        <i class='bx bx-check-circle toast-icon'></i>
+        <div class="message">
+          <span class="text text-1">Success</span>
+          <span class="text text-2">Your booking has been confirmed!</span>
+        </div>
+      </div>
+      <i class="bx bx-x toast-close"></i>
+      <div class="progress"></div>
+    </div>
+
+    <script src="checkout.js"></script>
+  </body>
+</html>

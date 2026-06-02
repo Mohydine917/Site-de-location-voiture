@@ -1,0 +1,123 @@
+[
+  {
+    "model": "rental.vehicle",
+    "pk": 1,
+    "fields": {
+      "brand": "Lexus",
+      "model": "LFA",
+      "type": "Luxury",
+      "price_per_day": 8000,
+      "image": "static/8.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 2,
+    "fields": {
+      "brand": "Mercedes",
+      "model": "AMG GT",
+      "type": "Luxury",
+      "price_per_day": 3000,
+      "image": "static/3.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 3,
+    "fields": {
+      "brand": "Mercedes",
+      "model": "4MATIC",
+      "type": "Luxury",
+      "price_per_day": 4500,
+      "image": "static/2.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 4,
+    "fields": {
+      "brand": "BMW",
+      "model": "X5 M",
+      "type": "Luxury",
+      "price_per_day": 2800,
+      "image": "static/4.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 5,
+    "fields": {
+      "brand": "Jeep",
+      "model": "WRANGLER",
+      "type": "Luxury",
+      "price_per_day": 4200,
+      "image": "static/1.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 6,
+    "fields": {
+      "brand": "AUDI",
+      "model": "RS Q8",
+      "type": "Luxury",
+      "price_per_day": 5000,
+      "image": "static/7.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 7,
+    "fields": {
+      "brand": "Alfa Romeo",
+      "model": "STELVIO",
+      "type": "Luxury",
+      "price_per_day": 1900,
+      "image": "static/6.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 8,
+    "fields": {
+      "brand": "Renault",
+      "model": "CLIO 5",
+      "type": "Regular",
+      "price_per_day": 500,
+      "image": "static/9.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 9,
+    "fields": {
+      "brand": "Renault",
+      "model": "CLIO 4",
+      "type": "Regular",
+      "price_per_day": 450,
+      "image": "static/10.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 10,
+    "fields": {
+      "brand": "Skoda",
+      "model": "OCTAVIA",
+      "type": "Regular",
+      "price_per_day": 700,
+      "image": "static/11.png"
+    }
+  },
+  {
+    "model": "rental.vehicle",
+    "pk": 11,
+    "fields": {
+      "brand": "Dacia",
+      "model": "Sandero",
+      "type": "Regular",
+      "price_per_day": 500,
+      "image": "static/12.png"
+    }
+  }
+] 

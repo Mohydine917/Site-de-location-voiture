@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Booking History - Rental Car</title>
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Squada+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="nav container">
+      <a href="index.html" class="logo">Rental Car <span>.</span></a>
+      <div class="navbar">
+        <a href="index.html" class="nav-link">Main Site</a>
+        <a href="#" class="nav-link active">My Bookings</a>
+      </div>
+      <div class="nav-icons">
+        <a href="#" id="logout-btn"><i class='bx bx-log-out'></i></a>
+        <div class="menu-icon">
+          <div class="line1"></div>
+          <div class="line2"></div>
+          <div class="line3"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <h1>My Booking History</h1>
+    <div id="message" class="message"></div>
+    <div class="filter-section">
+      <label>From: <input type="date" id="filter-start-date"></label>
+      <label>To: <input type="date" id="filter-end-date"></label>
+      <label>Status:
+        <select id="filter-status">
+          <option value="">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+      </label>
+      <button id="apply-filter-btn">Apply Filter</button>
+    </div>
+    <div class="table-container">
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Booking ID</th>
+            <th>Vehicle</th>
+            <th>Pickup Date</th>
+            <th>Return Date</th>
+            <th>Location</th>
+            <th>Total Price</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="bookings-table-body">
+          <!-- Bookings will be loaded here -->
+        </tbody>
+      </table>
+    </div>
+    <div id="booking-detail-modal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <span class="close-modal" id="close-detail-modal">&times;</span>
+        <h2>Booking Details</h2>
+        <div id="booking-detail-content"></div>
+      </div>
+    </div>
+  </main>
+  <script src="booking-history.js"></script>
+</body>
+</html> 

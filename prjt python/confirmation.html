@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Confirmation - Rental Car</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="confirmation.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Squada+One&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+        <div class="nav container">
+            <a href="index.html" class="logo">Rental Car <span>.</span></a>
+            <div class="navbar">
+              <a href="index.html" class="nav-link">Home</a>  
+              <a href="index.html#trending" class="nav-link">Trending</a>  
+              <a href="index.html#rentals" class="nav-link">Cars</a>  
+              <a href="#" class="nav-link">Localisation</a>  
+              <a href="#" class="nav-link">Reviews</a>  
+            </div>
+            <div class="nav-icons">
+              <a href="#"><i class='bx bx-search-alt'></i></a>
+              <a href="signin-up.html"><i class='bx bx-user user-icon'></i></a>
+              <div class="menu-icon">
+                <div class="line1"></div>  
+                <div class="line2"></div>  
+                <div class="line3"></div>  
+              </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="confirmation-container">
+      <div class="confirmation-card">
+        <div class="confirmation-header">
+          <div class="check-icon">
+            <i class='bx bx-check'></i>
+          </div>
+          <h1>Booking Confirmed!</h1>
+        </div>
+        
+        <div class="confirmation-content">
+          <div class="confirmation-message">
+            <p>Thank you for your booking. Your order has been confirmed and processed.</p>
+            <p class="order-id">Order #: <span id="order-id"></span></p>
+          </div>
+          
+          <div class="details-card">
+            <div class="details-header">
+              <h3>Booking Details</h3>
+            </div>
+            
+            <div class="details-content">
+              <div class="vehicle-info">
+                <div class="vehicle-thumbnail" id="vehicle-image">
+                  <!-- Vehicle image will be inserted here by JavaScript -->
+                </div>
+                
+                <div>
+                  <h4 id="vehicle-name"><!-- Vehicle name will be inserted here --></h4>
+                  <p id="vehicle-type"><!-- Vehicle type will be inserted here --></p>
+                </div>
+              </div>
+              
+              <div class="booking-info">
+                <div class="info-grid">
+                  <div class="info-item">
+                    <p class="label">Pickup Date</p>
+                    <p class="value" id="pickup-date"></p>
+                  </div>
+                  
+                  <div class="info-item">
+                    <p class="label">Return Date</p>
+                    <p class="value" id="return-date"></p>
+                  </div>
+                  
+                  <div class="info-item">
+                    <p class="label">Duration</p>
+                    <p class="value" id="duration"></p>
+                  </div>
+                  
+                  <div class="info-item">
+                    <p class="label">Pickup Location</p>
+                    <p class="value" id="location"></p>
+                  </div>
+                </div>
+                
+                <div class="total-price">
+                  <span>Total Paid:</span>
+                  <span id="total-price"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="details-card">
+            <div class="details-header">
+              <h3>Customer Information</h3>
+            </div>
+            
+            <div class="details-content">
+              <div class="info-grid">
+                <div class="info-item">
+                  <p class="label">Name</p>
+                  <p class="value" id="customer-name"></p>
+                </div>
+                
+                <div class="info-item">
+                  <p class="label">Email</p>
+                  <p class="value" id="customer-email"></p>
+                </div>
+                
+                <div class="info-item">
+                  <p class="label">Phone</p>
+                  <p class="value" id="customer-phone"></p>
+                </div>
+                
+                <div class="info-item">
+                  <p class="label">Address</p>
+                  <p class="value" id="customer-address"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="confirmation-footer">
+            <p>A confirmation email has been sent to <span id="email-address"></span></p>
+            <a href="index.html" class="return-home">Return to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="confirmation.js"></script>
+  </body>
+</html>
